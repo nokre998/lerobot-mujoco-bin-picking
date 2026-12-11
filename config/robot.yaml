@@ -1,0 +1,18 @@
+robot_xml: "../assets/upstream/Simulation/SO101/so101_new_calib.xml"
+actuator_names:
+  - shoulder_pan
+  - shoulder_lift
+  - elbow_flex
+  - wrist_flex
+  - wrist_roll
+  - gripper
+joint_names:
+  - shoulder_pan
+  - shoulder_lift
+  - elbow_flex
+  - wrist_flex
+  - wrist_roll
+  - gripper
+# Starter pose only. Values are radians for the five arm joints.
+home_position: [0.0, -0.5, 1.0, 0.5, 0.0, 0.5]
+control_scale: 1.0

@@ -1,0 +1,5 @@
+scene_xml: simulation/scene.xml
+timestep: 0.002
+max_steps: 5000
+render_width: 640
+render_height: 480

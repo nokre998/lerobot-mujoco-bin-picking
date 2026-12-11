@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+outputs/
+datasets/
+runs/
+assets/upstream/
+*.mp4
+*.png

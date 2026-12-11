@@ -1,0 +1,11 @@
+camera_name: overhead
+width: 640
+height: 480
+# Approximate camera intrinsics are derived from MuJoCo camera fovy.
+# Table mapping below must be calibrated for your final scene.
+table_z: 0.012
+workspace:
+  x_min: 0.10
+  x_max: 0.42
+  y_min: -0.22
+  y_max: 0.22
